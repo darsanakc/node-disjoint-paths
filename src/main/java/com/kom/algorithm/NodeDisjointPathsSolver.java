@@ -5,12 +5,9 @@ import com.kom.graph.FlowNetwork;
 import java.util.*;
 
 /**
- * Calculates the number of node-disjoint paths between two nodes
- * using max-flow with node-splitting transformation.
- *
- * Algorithm: Transform graph so each intermediate node has capacity 1,
- * then run Edmonds-Karp max-flow. The max flow value equals the number
- * of node-disjoint paths.
+ * Calculates the number of node-disjoint paths between two nodes using max-flow with node-splitting transformation.
+ * Algorithm: Transform graph so each intermediate node has capacity 1,then run Edmonds-Karp max-flow. The max flow value equals the number
+ of node-disjoint paths.
  */
 public class NodeDisjointPathsSolver {
 
@@ -19,7 +16,6 @@ public class NodeDisjointPathsSolver {
 
     /**
      * Transforms an undirected graph into a flow network for node-disjoint paths.
-     *
      * Node splitting: each intermediate node v becomes v_in -> v_out (capacity 1)
      * Source and target have higher capacity to allow multiple paths through them.
      */
@@ -61,7 +57,6 @@ public class NodeDisjointPathsSolver {
 
     /**
      * Calculates the number of node-disjoint paths between source and target.
-     *
      * @param graph The input undirected graph
      * @param source The source node ID
      * @param target The target node ID
@@ -88,7 +83,6 @@ public class NodeDisjointPathsSolver {
 
     /**
      * Edmonds-Karp algorithm: BFS-based Ford-Fulkerson for computing max flow.
-     *
      * @param flow The flow network with residual capacities
      * @param sourceName Name of the source node in the flow network
      * @param sinkName Name of the sink node in the flow network

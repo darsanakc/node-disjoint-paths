@@ -3,8 +3,7 @@ package com.kom.graph;
 import java.util.*;
 
 /**
- * Represents a flow network for max-flow algorithms.
- * Uses adjacency matrix for residual capacities (efficient for small/medium graphs).
+ * Represents a flow network for max-flow algorithms.Uses adjacency matrix for residual capacities (efficient for small/medium graphs).
  */
 public class FlowNetwork {
     // Maps node ID to integer index for efficient array access

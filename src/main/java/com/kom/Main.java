@@ -6,9 +6,6 @@ import com.kom.algorithm.NodeDisjointPathsSolver;
 
 /**
  * Main entry point for the node-disjoint paths calculator.
- *
- * Usage: java com.kom.Main <path-to-dot-file> [source] [target]
- * If no source/target provided, runs predefined test pairs.
  */
 public class Main {
     public static void main(String[] args) {
@@ -21,19 +18,18 @@ public class Main {
 
             Graph graph = DotParser.parse(dotFilePath);
 
-            System.out.println("✓ Successfully parsed!");
+            System.out.println("Successfully parsed!");
             System.out.println("  Nodes: " + graph.size());
             System.out.println("  Edges: " + graph.edgeCount());
             System.out.println();
 
             // Test pairs: {source, target}
-            // Using "->" instead of unicode arrow to avoid terminal encoding issues
             String[][] testPairs = {
                     {"n0", "n40"},
                     {"n1", "n37"},
                     {"n0", "n1"},
                     {"n7", "n30"},
-                    {"n4", "n36"}  // Additional test case
+                    {"n4", "n36"}
             };
 
             System.out.println("Calculating node-disjoint paths:");
@@ -52,7 +48,7 @@ public class Main {
             }
 
             System.out.println();
-            System.out.println("✓ Done! Ready for code review with Jonas.");
+            System.out.println("Code Success");
 
         } catch (Exception e) {
             System.err.println("✗ Error: " + e.getMessage());

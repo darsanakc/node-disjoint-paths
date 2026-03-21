@@ -9,8 +9,7 @@ import java.util.regex.Pattern;
 
 /**
  * Minimal parser for Graphviz DOT files.
- *
- * As per task requirements: ignores all node and edge attributes.
+ * Ignores all node and edge attributes.
  * Only extracts node IDs and undirected edges (using -- syntax).
  */
 public class DotParser {
